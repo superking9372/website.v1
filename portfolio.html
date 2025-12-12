@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work - Aarya Gandre</title>
+    <link rel="stylesheet" href="portfolio-style.css">
+</head>
+<body>
+    <!-- Background Animation -->
+    <div class="background-animation"></div>
+
+    <!-- Header with Logo -->
+    <header>
+        <a href="index.html">
+            <img src="images/2.png" alt="Logo" class="logo">
+        </a>
+    </header>
+
+    <div class="portfolio-container">
+        <h1>Work</h1>
+        
+        <!-- Navigation Tabs -->
+        <div class="tabs">
+            <button class="tab-button active" onclick="showSection('research')">research.</button>
+            <button class="tab-button" onclick="showSection('content')">content.</button>
+            <button class="tab-button" onclick="showSection('automations')">automations.</button>
+        </div>
+
+        <!-- Research Section -->
+        <div id="research" class="section active-section">
+            
+            <p class="coming-soon">imminent, in a bit</p>
+        </div>
+
+        <!-- Content Section -->
+        <div id="content" class="section">
+            
+            <p class="coming-soon">imminent, in a bit</p>
+        </div>
+
+        <!-- Automations Section -->
+        <div id="automations" class="section">
+            
+            <p class="coming-soon">imminent, in a bit</p>
+        </div>
+
+        <a href="index.html" class="back-link">← Back to Home</a>
+    </div>
+
+    <script>
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => {
+                section.classList.remove('active-section');
+            });
+
+            // Remove active class from all buttons
+            const buttons = document.querySelectorAll('.tab-button');
+            buttons.forEach(button => {
+                button.classList.remove('active');
+            });
+
+            // Show selected section
+            document.getElementById(sectionId).classList.add('active-section');
+
+            // Add active class to clicked button
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>
